@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kids | Zenvy</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">ZENVY</div>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="men.html">Men</a>
+    <a href="women.html">Women</a>
+    <a href="kids.html" class="active">Kids</a>
+    <a href="beauty.html">Beauty</a>
+    <a href="../cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+
+<!-- Banner -->
+<section class="kids-page">
+  <img src="../assets/kids-banner.png">
+</section>
+
+<!-- Gender Selection -->
+<section class="kids-page">
+  <div class="gender-section">
+
+    <div class="gender-card" onclick="showGender('boys')">
+      <img src="../assets/boys-banner.png">
+      <h2>Boys Collection</h2>
+    </div>
+
+    <div class="gender-card" onclick="showGender('girls')">
+      <img src="../assets/girls-banner.png">
+      <h2>Girls Collection</h2>
+    </div>
+
+  </div>
+</section>
+
+<!-- Boys Section -->
+<section id="boysSection" class="hidden">
+    <h2 class="center">𓅰 𓅬 𓅭 𓅮 𓅯Boys Categories𓅰 𓅬 𓅭 𓅮 𓅯</h2>
+  
+    <div class="category-grid">
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=boys&category=tshirts">
+        <img src="../assets/boytshirt.jpeg">
+        <h3>T-Shirts</h3>
+      </a>
+  
+      <a class="category-card"
+      href="product-list.html?section=kids&gender=boys&category=shirts">
+        <img src="../assets/boyshirt.jpeg">
+        <h3>Shirts</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=boys&category=jeans">
+        <img src="../assets/boyjean.jpeg">
+        <h3>Jeans</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=boys&category=jackets">
+        <img src="../assets/boyjacket.jpeg">
+        <h3>Jackets</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=boys&category=socks">
+        <img src="../assets/boysock.jpeg">
+        <h3>Socks</h3>
+      </a>
+  
+    </div>
+  
+    <div class="product-grid" id="boysProducts"></div>
+  </section>
+  
+
+<!-- Girls Section -->
+<section id="girlsSection" class="hidden">
+    <h2 class="center">𖡼 Girls Categories 𖡼</h2>
+  
+    <div class="category-grid">
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=girls&category=tshirts">
+        <img src="../assets/girltshirt.jpeg">
+        <h3>t-shirts</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=girls&category=dresses">
+        <img src="../assets/girldress.jpeg">
+        <h3>dresses</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=girls&category=tops">
+        <img src="../assets/girltop.jpeg">
+        <h3>Tops</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=girls&category=jeans">
+        <img src="../assets/girljeans.jpeg">
+        <h3>Jeans</h3>
+      </a>
+  
+      <a class="category-card" 
+      href="product-list.html?section=kids&gender=girls&category=coordset">
+        <img src="../assets/girlcoord.jpeg">
+        <h3>Co-ord Set</h3>
+      </a>
+  
+    </div>
+  
+    <div class="product-grid" id="girlsProducts"></div>
+  </section>
+  
+
+<!-- JS Link -->
+<script src="../js/script.js"></script>
+
+</body>
+</html>
